@@ -1,0 +1,15 @@
+{
+  "source": "openverse",
+  "provider": "jamendo",
+  "id": "f102eb5d-b008-4a74-aa3d-1120fba29d08",
+  "title": "Lofi House",
+  "creator": "AstroShroom",
+  "license": "by-sa",
+  "license_version": "3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "duration_s": 123.0,
+  "url": "https://prod-1.storage.jamendo.com/?trackid=1356703&format=mp32",
+  "filetype": "mp3",
+  "landing": "https://www.jamendo.com/track/1356703",
+  "attribution": "\"Lofi House\" by AstroShroom is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+}

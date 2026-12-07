@@ -1,0 +1,2 @@
+- `lofy.mp3`: "Lofy" by macouno is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (https://www.jamendo.com/track/317391)
+- `lofi-house.mp3`: "Lofi House" by AstroShroom is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (https://www.jamendo.com/track/1356703)

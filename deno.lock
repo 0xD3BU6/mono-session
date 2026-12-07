@@ -1,0 +1,39 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@deno/installer-shell-setup@*": "0.3.4"
+  },
+  "jsr": {
+    "@deno/installer-shell-setup@0.3.4": {
+      "integrity": "48665d1a737d487cce6874bc97bba70a5aeffa7053aca3f60df93c6fab8963b4"
+    }
+  },
+  "workspace": {
+    "packageJson": {
+      "dependencies": [
+        "npm:@fontsource/ibm-plex-mono@^5.3.0",
+        "npm:@fontsource/ibm-plex-sans@^5.3.0",
+        "npm:@shikijs/langs@^4.6.0",
+        "npm:@shikijs/monaco@^4.6.0",
+        "npm:@shikijs/themes@^4.6.0",
+        "npm:@tauri-apps/api@^2.12.5",
+        "npm:@tauri-apps/cli@^2.12.6",
+        "npm:@tauri-apps/plugin-dialog@^2.8.4",
+        "npm:@types/react-dom@^19.3.0",
+        "npm:@types/react@^19.3.0",
+        "npm:@vitejs/plugin-react@^6.3.0",
+        "npm:@xterm/addon-fit@0.11",
+        "npm:@xterm/addon-webgl@0.19",
+        "npm:@xterm/xterm@6",
+        "npm:lucide-react@^1.76.0",
+        "npm:monaco-editor@0.57",
+        "npm:react-dom@^19.3.1",
+        "npm:react@^19.3.1",
+        "npm:shiki@^4.6.0",
+        "npm:typescript@^7.0.2",
+        "npm:vite@^8.3.8",
+        "npm:zustand@^5.1.0"
+      ]
+    }
+  }
+}

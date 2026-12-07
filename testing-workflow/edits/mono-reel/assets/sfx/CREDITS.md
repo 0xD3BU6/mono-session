@@ -1,0 +1,7 @@
+- `whoosh.mp3`: "Swipe Whoosh" by qubodup is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (https://freesound.org/people/qubodup/sounds/60007)
+- `whoosh-deep.mp3`: "Deep Whoosh #1" by Kinoton is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (https://freesound.org/people/Kinoton/sounds/351256)
+- `click.mp3`: "SFX UI Button Click" by suntemple is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (https://freesound.org/people/suntemple/sounds/253168)
+- `pop.mp3`: "Mouth pop" by jcallison is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (https://freesound.org/people/jcallison/sounds/258269)
+- `buzzer.mp3`: "Wrong Answer Buzzer" by -Andreas is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (https://freesound.org/people/-Andreas/sounds/650842)
+- `ding.mp3`: "Soft-Notifications - Bell - Ding-Dong.mp3" by LegitCheese is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (https://freesound.org/people/LegitCheese/sounds/571513)
+- `typing.mp3`: "Keyboard Typing Sounds - ‎27 November ‎2011, ‏‎12:11:52 A.M." by crz1990 is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (https://freesound.org/people/crz1990/sounds/135872)

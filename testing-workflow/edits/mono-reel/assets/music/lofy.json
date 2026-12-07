@@ -1,0 +1,15 @@
+{
+  "source": "openverse",
+  "provider": "jamendo",
+  "id": "b386828e-b628-45f6-b900-6441a49cc977",
+  "title": "Lofy",
+  "creator": "macouno",
+  "license": "by",
+  "license_version": "3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "duration_s": 160.0,
+  "url": "https://prod-1.storage.jamendo.com/?trackid=317391&format=mp32",
+  "filetype": "mp3",
+  "landing": "https://www.jamendo.com/track/317391",
+  "attribution": "\"Lofy\" by macouno is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/."
+}

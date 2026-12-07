@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:06,300
+Folks, especially developers from pre-air, do you guys miss the feeling of opening hundreds
+
+2
+00:00:06,300 --> 00:00:13,380
+of tabs, searching the same problem across multiple websites and eventually end up finding
+
+3
+00:00:13,380 --> 00:00:19,500
+similar solution on some random genius Chinese developer person blog site, and after that
+
+4
+00:00:19,500 --> 00:00:21,680
+figuring out rest by yourself.
+
+5
+00:00:23,200 --> 00:00:24,420
+Do you miss that feeling?
+
+6
+00:00:24,900 --> 00:00:26,120
+Do you miss that dopamine hit?
+
+7
+00:00:26,860 --> 00:00:32,240
+That you used to get after solving that one frustrating error?
+
+8
+00:00:33,300 --> 00:00:34,420
+Because honestly, I do.
+
+9
+00:00:35,540 --> 00:00:37,320
+Don't get me wrong, AI is incredible.
+
+10
+00:00:37,920 --> 00:00:42,900
+I personally use AI in my daily workflows, daily development workflow, security workflows.
+
+11
+00:00:44,080 --> 00:00:49,320
+But sometime I miss the feeling of figuring out things out of my own.
+
+12
+00:00:51,240 --> 00:00:59,040
+You know, sitting for putting on your headphones, getting completely into zone, and focusing
+
+13
+00:00:59,040 --> 00:01:02,160
+on that one specific problem until you crack it.
+
+14
+00:01:02,800 --> 00:01:03,600
+I miss that process.
+
+15
+00:01:04,680 --> 00:01:05,020
+So.
+

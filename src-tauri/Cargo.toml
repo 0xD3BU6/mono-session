@@ -1,0 +1,34 @@
+[package]
+name = "mono-session"
+version = "0.1.1"
+description = "AI-free focused coding sessions"
+edition = "2021"
+rust-version = "1.90"
+
+[lib]
+name = "mono_session_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2.12", features = [] }
+tauri-plugin-dialog = "2"
+# Research-browser tabs are created with wry directly so they can be placed
+# precisely over the browser panel (Tauri's Linux child webviews can't be positioned).
+wry = "0.57"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.37", features = ["bundled"] }
+portable-pty = "0.9"
+ignore = "0.4"
+url = "2"
+uuid = { version = "1", features = ["v4"] }
+# Already part of the dependency tree via tauri; used for main-thread round trips.
+tokio = { version = "1", features = ["sync", "time"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+gtk = "0.18"
+# Same version wry uses; needed for WebKit content blockers (not exposed by wry).
+webkit2gtk = { version = "2.0", features = ["v2_40"] }

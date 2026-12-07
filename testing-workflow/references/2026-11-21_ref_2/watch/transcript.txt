@@ -1,0 +1,7 @@
+If you upload images into Claude and ask it to animate these images, it will not work.
+Instead, go to Magnific, copy this code, then go back to Claude and go to Customize,
+Connectors and paste this code in here.
+Now you can ask Claude to use the Seed Arms Generation skill and upload these images,
+and it will work seamlessly.
+If you want to learn the whole workflow for you and your team and type AI in the comments
+and I'll send you a link.

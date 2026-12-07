@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "historyId": "d896476a-bc29-4195-929c-55b1912b9e69",
+  "currentRevision": "d9333dca-44e0-45f3-9e3f-73ed87d05265",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/home/dazai/.local/share/hyperframes/history/d896476a-bc29-4195-929c-55b1912b9e69/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/home/dazai/.local/share/hyperframes/history/d896476a-bc29-4195-929c-55b1912b9e69/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/home/dazai/.local/share/hyperframes/history/d896476a-bc29-4195-929c-55b1912b9e69/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "8ff8d3f2494835aef69e8f3ad77e67368317290b2c561667691f1d6990db1806",
+      "content": "/home/dazai/.local/share/hyperframes/history/d896476a-bc29-4195-929c-55b1912b9e69/blobs/8f/8ff8d3f2494835aef69e8f3ad77e67368317290b2c561667691f1d6990db1806"
+    },
+    "meta.json": {
+      "hash": "822b7d61b279c8f1902d220ba86c1f6cf23c54a444127fd93dbb1b36502f809f",
+      "content": "/home/dazai/.local/share/hyperframes/history/d896476a-bc29-4195-929c-55b1912b9e69/blobs/82/822b7d61b279c8f1902d220ba86c1f6cf23c54a444127fd93dbb1b36502f809f"
+    },
+    "package.json": {
+      "hash": "827487dacf9c92326f4251ebfa7e1a292b4e8acf2444b411619617f1d0faf78a",
+      "content": "/home/dazai/.local/share/hyperframes/history/d896476a-bc29-4195-929c-55b1912b9e69/blobs/82/827487dacf9c92326f4251ebfa7e1a292b4e8acf2444b411619617f1d0faf78a"
+    }
+  },
+  "revisions": {
+    "d9333dca-44e0-45f3-9e3f-73ed87d05265": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795217182934,
+      "endedAt": 1795217182935,
+      "files": {
+        "package.json": {
+          "before": "/home/dazai/.local/share/hyperframes/history/d896476a-bc29-4195-929c-55b1912b9e69/blobs/86/8672648d00f6147587c9c3168cce1294d05938d4ced60e01423d8699739f2458",
+          "after": "/home/dazai/.local/share/hyperframes/history/d896476a-bc29-4195-929c-55b1912b9e69/blobs/82/827487dacf9c92326f4251ebfa7e1a292b4e8acf2444b411619617f1d0faf78a"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "d9333dca-44e0-45f3-9e3f-73ed87d05265",
+      "id": "043a4aa0-272a-4b83-bbbb-f60a9f6a8a05"
+    },
+    "revisions": {
+      "d9333dca-44e0-45f3-9e3f-73ed87d05265": [
+        {
+          "id": "043a4aa0-272a-4b83-bbbb-f60a9f6a8a05",
+          "scope": "project",
+          "report": "/home/dazai/Documents/fuckingaround/mono-session/testing-workflow/tools/hyperframes/.hyperframes/artifacts/checks/043a4aa0-272a-4b83-bbbb-f60a9f6a8a05.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795217185170,
+          "contentHash": "3bb28c0e63095380ff2b67ee8e81cb1bc6c534671f3804202e3008dee22c6295",
+          "revision": "d9333dca-44e0-45f3-9e3f-73ed87d05265",
+          "inputFingerprint": "6430ea0004ca8fd9fb5ed96c3f4950ee4cfcedbecfcef31561173575d9a7ad68",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e1b5fb85-91c5-47d9-be08-706883704e9f",
+      "completedAt": 1795217110060,
+      "output": "/home/dazai/Documents/fuckingaround/mono-session/testing-workflow/tools/hyperframes/renders/test.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

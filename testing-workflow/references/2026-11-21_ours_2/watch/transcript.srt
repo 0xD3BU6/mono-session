@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:06,060
+So, here is the deal. I built mono session. It's a coding environment where you can set
+
+2
+00:00:06,800 --> 00:00:11,100
+your session duration based on how much time you want to dedicate to a problem.
+
+3
+00:00:12,400 --> 00:00:20,700
+And once the session is started, you lock down into a sandbox environment where you have your
+
+4
+00:00:20,700 --> 00:00:29,340
+ID, your browser and no AI tools. For that specific time period, you can research, you can code,
+
+5
+00:00:29,340 --> 00:00:36,020
+you can explore without relying on any AI agent, any AI tool or any AI chatbot.
+
+6
+00:00:38,140 --> 00:00:43,900
+There is a no shortcut, no instant answer, just you, your code, your problem and the
+
+7
+00:00:43,900 --> 00:00:49,080
+satisfaction of figuring out things out of yourself. Maybe it's time to bring back that feeling.
+
+8
+00:00:49,680 --> 00:00:50,800
+So, this is the mono session.
+

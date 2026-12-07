@@ -1,0 +1,8 @@
+So, here is the deal. I built mono session. It's a coding environment where you can set
+your session duration based on how much time you want to dedicate to a problem.
+And once the session is started, you lock down into a sandbox environment where you have your
+ID, your browser and no AI tools. For that specific time period, you can research, you can code,
+you can explore without relying on any AI agent, any AI tool or any AI chatbot.
+There is a no shortcut, no instant answer, just you, your code, your problem and the
+satisfaction of figuring out things out of yourself. Maybe it's time to bring back that feeling.
+So, this is the mono session.

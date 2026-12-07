@@ -1,0 +1,10 @@
+node_modules
+dist
+*.log
+dist-deb
+# media / video (do not upload)
+*.mp4
+*.mov
+*.mkv
+*.webm
+testing-workflow/edits/mono-reel/build/

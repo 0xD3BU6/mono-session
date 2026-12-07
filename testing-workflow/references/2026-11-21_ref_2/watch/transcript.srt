@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:04,940
+If you upload images into Claude and ask it to animate these images, it will not work.
+
+2
+00:00:05,380 --> 00:00:10,740
+Instead, go to Magnific, copy this code, then go back to Claude and go to Customize,
+
+3
+00:00:11,020 --> 00:00:12,800
+Connectors and paste this code in here.
+
+4
+00:00:13,120 --> 00:00:17,100
+Now you can ask Claude to use the Seed Arms Generation skill and upload these images,
+
+5
+00:00:17,420 --> 00:00:18,800
+and it will work seamlessly.
+
+6
+00:00:27,380 --> 00:00:31,000
+If you want to learn the whole workflow for you and your team and type AI in the comments
+
+7
+00:00:31,000 --> 00:00:31,780
+and I'll send you a link.
+

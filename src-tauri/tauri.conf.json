@@ -1,0 +1,35 @@
+{
+  "productName": "Mono Session",
+  "version": "0.1.1",
+  "identifier": "dev.monosession.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.png"
+    ],
+    "category": "DeveloperTool",
+    "shortDescription": "AI-free focused coding sessions",
+    "longDescription": "A focused coding workspace with an editor, terminal and research browser that blocks AI assistants for the length of a session.",
+    "linux": {
+      "deb": {
+        "section": "devel"
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "@fontsource/sedgwick-ave-display/latin.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Yuji Boku (SIL OFL 1.1, licence in public/licenses/), subset to the few glyphs the site uses. */
+@font-face {
+  font-family: "Yuji Boku Subset";
+  src: url("./assets/yuji-boku-subset.woff") format("woff");
+  font-display: swap;
+}
+
+/*
+ * shadcn tokens. Values are overwritten at runtime by src/lib/theme.ts from the
+ * same palettes the desktop app ships, so the site can switch themes live.
+ */
+:root {
+  --background: #282c33;
+  --foreground: #dce0e5;
+  --card: #2f343e;
+  --card-foreground: #dce0e5;
+  --popover: #2f343e;
+  --popover-foreground: #dce0e5;
+  --primary: #74ade8;
+  --primary-foreground: #1c2027;
+  --secondary: #3b414d;
+  --secondary-foreground: #dce0e5;
+  --muted: #2f343e;
+  --muted-foreground: #a9afbc;
+  --accent: #3b414d;
+  --accent-foreground: #dce0e5;
+  --destructive: #d07277;
+  --border: #363c46;
+  --input: #464b57;
+  --ring: #74ade8;
+  --radius: 0.75rem;
+
+  /* extra palette colours */
+  --chrome: #3b414d;
+  --faint: #878a98;
+  --c-green: #a1c181;
+  --c-yellow: #dec184;
+  --c-red: #d07277;
+  --c-purple: #b477cf;
+  --c-cyan: #6eb4bf;
+}
+
+@theme inline {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, monospace;
+  --font-tag: "Sedgwick Ave Display", "Permanent Marker", cursive;
+  --font-jp: "Yuji Boku Subset", "Noto Serif JP", serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chrome: var(--chrome);
+  --color-faint: var(--faint);
+  --color-ok: var(--c-green);
+  --color-warn: var(--c-yellow);
+  --color-bad: var(--c-red);
+  --color-violet: var(--c-purple);
+  --color-teal: var(--c-cyan);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-blink: blink 1.1s steps(1) infinite;
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    overflow-x: clip;
+    transition:
+      background-color 0.3s,
+      color 0.3s;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--primary) 35%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
